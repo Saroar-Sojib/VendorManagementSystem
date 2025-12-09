@@ -1,0 +1,7 @@
+#Alembic
+# Basic Operations of Alembic
+1. alembic init alembic  # create alembic directory
+2. alembic revision -m "init"  # create migration script
+3. alembic revision --autogenerate -m "add email column to users"
+4. alembic upgrade head  # upgrade database #Creates a new migration script with your custom message
+
